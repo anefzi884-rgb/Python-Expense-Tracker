@@ -73,9 +73,11 @@ def show_average():
     print(f"Average: {average:.2f}")
 
 
+
+
 def main():
     while True:
-        print("\n===== SMART EXPENSE TRACKER =====")
+        print("\n===== SMART PERSONAL EXPENSE TRACKER =====")
         print("1. Add an expense")
         print("2. View expenses")
         print("3. Show total")
@@ -100,6 +102,11 @@ def main():
             show_average()
         else:
             print("Invalid option.")
+
+
+if __name__ == "__main__":
+    main()
+
 
 
 if __name__ == "__main__":
